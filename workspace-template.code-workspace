@@ -1,0 +1,36 @@
+{
+	"folders": [
+		{
+			"name": "🆕 New Project",
+			"path": "."
+		}
+	],
+	"settings": {
+		"python.defaultInterpreterPath": "./.venv/Scripts/python.exe",
+		"python.terminal.activateEnvironment": true,
+		"files.exclude": {
+			"**/__pycache__": true,
+			"**/*.pyc": true,
+			".venv": false,
+			"node_modules": true
+		},
+		"editor.formatOnSave": true,
+		"python.formatting.provider": "black",
+		"files.associations": {
+			"*.py": "python",
+			"*.js": "javascript",
+			"*.ts": "typescript",
+			"*.html": "html",
+			"*.css": "css"
+		}
+	},
+	"extensions": {
+		"recommendations": [
+			"ms-python.python",
+			"ms-python.black-formatter",
+			"ms-python.flake8"
+		]
+	}
+}
+
+

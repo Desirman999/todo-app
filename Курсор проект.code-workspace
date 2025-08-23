@@ -1,0 +1,29 @@
+{
+	"folders": [
+		{
+			"name": "📝 Todo App Project",
+			"path": "."
+		}
+	],
+	"settings": {
+		"python.defaultInterpreterPath": "./.venv/Scripts/python.exe",
+		"python.terminal.activateEnvironment": true,
+		"files.exclude": {
+			"**/__pycache__": true,
+			"**/*.pyc": true,
+			".venv": false
+		},
+		"editor.formatOnSave": true,
+		"python.formatting.provider": "black",
+		"files.associations": {
+			"*.py": "python"
+		}
+	},
+	"extensions": {
+		"recommendations": [
+			"ms-python.python",
+			"ms-python.black-formatter",
+			"ms-python.flake8"
+		]
+	}
+}
